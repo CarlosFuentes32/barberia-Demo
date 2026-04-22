@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbería Demo</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>Barbería Demo</h1>
+    <p>Estilo, precisión y elegancia</p>
+    <a href="#reserva" class="btn">Reservar tu hora</a>
+  </div>
+</header>
+
+<section class="services">
+  <h2>Servicios</h2>
+  <div class="card">Corte de cabello - $10.000</div>
+  <div class="card">Perfilado de Barba - $7.000</div>
+  <div class="card">Corte + Barba - $15.000</div>
+</section>
+
+<section id="reserva" class="booking">
+  <h2>Reserva tu hora</h2>
+
+  <form id="form">
+
+    <select id="barbero" required>
+      <option value="">Selecciona barbero</option>
+      <option value="Carlos">Carlos</option>
+      <option value="Pedro">Pedro</option>
+      <option value="Luis">Luis</option>
+    </select>
+
+    <input type="text" placeholder="Nombre" required>
+
+    <div class="telefono">
+      <span>+569</span>
+      <input type="tel" id="telefono" required>
+    </div>
+
+    <input type="date" id="fecha" required>
+
+    <select id="hora" required>
+      <option value="">Selecciona hora</option>
+    </select>
+
+    <button type="submit">Reservar</button>
+  </form>
+
+  <div class="lista-reservas"></div>
+</section>
+
+<footer>
+  <p>📍 San Bernardo, Chile</p>
+</footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

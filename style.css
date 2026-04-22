@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: opacity 1.5s;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 4rem;
+}
+
+.btn {
+  background: #c59d5f;
+  padding: 12px 25px;
+  text-decoration: none;
+  color: white;
+}
+
+/* SERVICIOS */
+.services {
+  padding: 40px;
+  text-align: center;
+}
+
+.card {
+  background: #1a1a1a;
+  margin: 10px auto;
+  padding: 20px;
+  max-width: 300px;
+}
+
+/* RESERVA */
+.booking {
+  padding: 40px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select {
+  padding: 10px;
+  background: #222;
+  color: white;
+  border: none;
+}
+
+.telefono {
+  display: flex;
+}
+
+.telefono span {
+  background: #444;
+  padding: 10px;
+}
+
+button {
+  background: black;
+  color: white;
+  padding: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
